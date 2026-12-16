@@ -1,6 +1,6 @@
 # DreamJar privacy policy
 
-Last updated: 2026-12-14
+Last updated: 2026-12-15
 
 ## English
 
@@ -12,7 +12,11 @@ There are no ads, no tracking and no measuring of how you use the app.
 
 A backup file leaves this device only when you save or send it. It is locked with your backup code. Where you keep it has its own rules.
 
+On Android, a parent can turn on an automatic copy. Once a day the app saves a backup, locked with the same backup code, into a folder the parent chose. The app does not send it anywhere: the folder may be on the phone or in a storage service you choose, and that place has its own rules. A parent can stop it at any time. Android’s own automatic backup of apps is turned off for DreamJar.
+
 An iPhone or iPad may include the app’s locked data in the device’s own backup.
+
+If a parent turns on read aloud, a child can tap a speaker button to hear the screen read out. The words are spoken by the voice built into the phone, and the app does not send them to us. Whether that voice works only on the phone is up to the phone’s own settings and voice.
 
 To erase everything, use “Delete all family data”. Removing the app also removes its data from this device.
 
@@ -26,6 +30,10 @@ Reklam, takip ve uygulamayı nasıl kullandığınızın ölçümü yoktur.
 
 Yedek dosyası bu cihazdan yalnızca siz kaydettiğinizde veya gönderdiğinizde çıkar. Yedek kodunuzla kilitlidir. Sakladığınız yerin kendi kuralları vardır.
 
+Android’de bir ebeveyn otomatik kopyayı açabilir. Uygulama günde bir kez, aynı yedek koduyla kilitlenmiş bir yedeği ebeveynin seçtiği bir klasöre kaydeder. Uygulama bunu hiçbir yere göndermez: klasör telefonda ya da sizin seçtiğiniz bir depolama hizmetinde olabilir ve orası kendi kurallarına tabidir. Bir ebeveyn bunu istediği zaman durdurabilir. Android’in uygulamalar için kendi otomatik yedeği DreamJar için kapalıdır.
+
 iPhone veya iPad, uygulamanın kilitli verilerini cihazın kendi yedeğine katabilir.
+
+Bir ebeveyn sesli okumayı açarsa, çocuk bir hoparlör düğmesine dokunarak ekranın okunmasını dinleyebilir. Sözcükleri telefonun kendi içindeki ses okur ve uygulama bunları bize göndermez. Bu sesin yalnızca telefonda çalışıp çalışmadığı telefonun kendi ayarlarına ve sesine bağlıdır.
 
 Her şeyi silmek için “Tüm aile verilerini sil”i kullanın. Uygulamayı kaldırmak da verilerini bu cihazdan siler.
