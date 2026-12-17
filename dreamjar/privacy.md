@@ -26,7 +26,7 @@ Records stay on the device until a parent deletes them or the app is removed, ap
 
 To erase everything, use “Delete all family data”. Removing the app removes the data the app keeps inside itself from this device. It does not delete separate backup files you saved, including an automatic copy in a folder you chose (even on this device), a storage service, or the device’s own backup. Those you can delete yourself.
 
-Because we do not hold your family’s records, you see, change and delete them directly in the app. For anything we do hold, such as an email you send us, write to us and we will help. We use what you send only to answer you, keep it only as long as needed to help, and delete it if you ask.
+Because we do not hold your family’s records, you see, change and delete them directly in the app. For anything we do hold, such as an email you send us, write to us and we will help. We use what you send only to answer you. We keep it only as long as reasonably necessary to respond, to keep relevant support records, or to meet legal obligations, and you may ask us to delete it, subject to any legal retention requirements.
 
 If we change this policy, we will post the new version here and update the date at the top.
 
@@ -56,7 +56,7 @@ Bir ebeveyn kayıtları silene veya uygulama kaldırılana kadar kayıtlar cihaz
 
 Her şeyi silmek için “Tüm aile verilerini sil”i kullanın. Uygulamayı kaldırmak, uygulamanın kendi içinde tuttuğu verileri bu cihazdan siler. Kaydettiğiniz ayrı yedek dosyalarını silmez; seçtiğiniz bir klasördeki otomatik kopya (bu cihazda olsa bile), bir depolama hizmeti ya da cihazın kendi yedeği dahil. Bunları kendiniz silebilirsiniz.
 
-Ailenizin kayıtlarını biz tutmadığımız için onları doğrudan uygulamada görür, değiştirir ve silersiniz. Bizim tuttuğumuz bilgiler için, örneğin bize gönderdiğiniz bir e-posta, bize yazın, yardımcı oluruz. Gönderdiğinizi yalnızca size yanıt vermek için kullanırız, yardım için gerektiği kadar saklarız ve isterseniz sileriz.
+Ailenizin kayıtlarını biz tutmadığımız için onları doğrudan uygulamada görür, değiştirir ve silersiniz. Bizim tuttuğumuz bilgiler için, örneğin bize gönderdiğiniz bir e-posta, bize yazın, yardımcı oluruz. Gönderdiğinizi yalnızca size yanıt vermek için kullanırız. Yanıt vermek, ilgili destek kayıtlarını tutmak veya yasal yükümlülükleri yerine getirmek için makul ölçüde gerektiği kadar saklarız ve yasal saklama gereklilikleri saklı kalmak üzere silmemizi isteyebilirsiniz.
 
 Bu politikayı değiştirirsek yeni sürümü burada yayımlar ve üstteki tarihi güncelleriz.
 
