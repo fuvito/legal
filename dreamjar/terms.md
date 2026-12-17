@@ -10,7 +10,7 @@ Only a parent or legal guardian (an adult of legal age where they live) may agre
 
 A parent decides which adventures are offered or agreed, and makes sure each one is safe for that child. We do not run, supervise or take responsibility for real-world activities or interactions outside the app.
 
-Your records are kept only on your device. We cannot see them or bring them back. Keep a backup, its code and your PINs safe.
+Your records are kept only on your device. We cannot see them or bring them back. Keep your backups, backup code, recovery code and PINs safe.
 
 If you download DreamJar through an app store, you must also follow that store’s terms. DreamJar includes open-source code, which comes under its own licences (see [Open-source licences](https://www.fuatyazar.com/dreamjar/licences)).
 
@@ -26,7 +26,7 @@ Bu koşulları yalnızca bir ebeveyn veya yasal veli (yaşadığı yerde yasal y
 
 Hangi maceraların önerileceğine veya kabul edileceğine ebeveyn karar verir ve her birinin o çocuk için güvenli olmasını sağlar. Uygulamanın dışındaki gerçek hayat etkinliklerini veya etkileşimlerini yürütmeyiz, denetlemeyiz ve bunların sorumluluğunu üstlenmeyiz.
 
-Kayıtlarınız yalnızca cihazınızda tutulur. Onları göremeyiz ve geri getiremeyiz. Yedeğinizi, kodunu ve PIN’lerinizi güvende tutun.
+Kayıtlarınız yalnızca cihazınızda tutulur. Onları göremeyiz ve geri getiremeyiz. Yedeklerinizi, yedek kodunu, kurtarma kodunu ve PIN’lerinizi güvende tutun.
 
 DreamJar’ı bir uygulama mağazasından indirirseniz o mağazanın koşullarına da uymanız gerekir. DreamJar, kendi lisansları altında sunulan açık kaynak kod içerir ([Açık kaynak lisansları](https://www.fuatyazar.com/dreamjar/licences) sayfasına bakın).
 

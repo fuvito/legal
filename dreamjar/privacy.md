@@ -20,7 +20,7 @@ An iPhone or iPad may include the app’s locked data in the device’s own back
 
 If a parent turns on read aloud, a child can tap a speaker button to hear the screen read out. The words are spoken by the voice built into the phone, and the app does not send them to us. Whether that voice works only on the phone is up to the phone’s own settings and voice.
 
-To erase everything, use “Delete all family data”. Removing the app also removes its data from this device. It does not delete backup files you saved elsewhere, such as an automatic copy in a folder, a storage service or the device’s own backup. Those you can delete yourself.
+To erase everything, use “Delete all family data”. Removing the app removes the data the app keeps inside itself from this device. It does not delete separate backup files you saved, including an automatic copy in a folder you chose (even on this device), a storage service, or the device’s own backup. Those you can delete yourself.
 
 If we change this policy, we will post the new version here and update the date at the top.
 
@@ -44,7 +44,7 @@ iPhone veya iPad, uygulamanın kilitli verilerini cihazın kendi yedeğine katab
 
 Bir ebeveyn sesli okumayı açarsa, çocuk bir hoparlör düğmesine dokunarak ekranın okunmasını dinleyebilir. Sözcükleri telefonun kendi içindeki ses okur ve uygulama bunları bize göndermez. Bu sesin yalnızca telefonda çalışıp çalışmadığı telefonun kendi ayarlarına ve sesine bağlıdır.
 
-Her şeyi silmek için “Tüm aile verilerini sil”i kullanın. Uygulamayı kaldırmak da verilerini bu cihazdan siler. Başka bir yere kaydettiğiniz yedek dosyalarını silmez; örneğin bir klasördeki otomatik kopya, bir depolama hizmeti ya da cihazın kendi yedeği. Bunları kendiniz silebilirsiniz.
+Her şeyi silmek için “Tüm aile verilerini sil”i kullanın. Uygulamayı kaldırmak, uygulamanın kendi içinde tuttuğu verileri bu cihazdan siler. Kaydettiğiniz ayrı yedek dosyalarını silmez; seçtiğiniz bir klasördeki otomatik kopya (bu cihazda olsa bile), bir depolama hizmeti ya da cihazın kendi yedeği dahil. Bunları kendiniz silebilirsiniz.
 
 Bu politikayı değiştirirsek yeni sürümü burada yayımlar ve üstteki tarihi güncelleriz.
 
