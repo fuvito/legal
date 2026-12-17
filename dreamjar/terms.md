@@ -4,32 +4,40 @@ Last updated: 2026-12-17
 
 ## English
 
-DreamJar is a tool for a family to note a child’s savings and dreams. It is not a bank or a payment service. It holds no money, and what is written in it creates no debt or legal right between anyone.
+DreamJar is published by Fuat Yazar, an individual, not a company. It is a record-keeping and educational tool for a family to note a child’s savings and dreams. It is not a bank or a payment service, and it holds no money. Entries in the app do not themselves create, transfer or guarantee money, ownership, debts or payment obligations. Any real-world arrangement stays between the people involved and is governed by their own agreements and the law.
 
 Only a parent or legal guardian (an adult of legal age where they live) may agree to these terms, set the app up, decide what goes into it and look after how a child uses it.
 
 A parent decides which adventures are offered or agreed, and makes sure each one is safe for that child. We do not run, supervise or take responsibility for real-world activities or interactions outside the app.
 
-Your records are kept only on your device. We cannot see them or bring them back. Keep your backups, backup code, recovery code and PINs safe.
+Your records are kept only on your device. We cannot see them or bring them back. You are responsible for keeping your device secure, and for keeping your backups, backup code, recovery code and PINs safe.
 
-If you download DreamJar through an app store, you must also follow that store’s terms. DreamJar includes open-source code, which comes under its own licences (see [Open-source licences](https://www.fuatyazar.com/dreamjar/licences)).
+If you download DreamJar through an app store, you must also follow that store’s terms. DreamJar includes open-source code, which comes under its own licences (see [Open-source licences](https://www.fuatyazar.com/dreamjar/licences)). The name, design and pictures of DreamJar belong to its publisher. You may use the app for your own family, but not copy or resell it, apart from what the open-source licences allow.
 
-DreamJar is provided as it is, without any promise that it is free of faults. As far as the law allows, we are not liable for loss that comes from using it, lost records and lost backups included. Your rights under the law where you live stay as they are.
+We may update, change or stop offering DreamJar. The app already on your device keeps its records, but it may stop working with future versions of your device’s software. Because there are no accounts, we do not suspend or end anyone’s access: you can stop using DreamJar at any time by deleting your data and removing the app.
 
-These terms may change from time to time. When we post an updated version, the new text takes effect when it is published, and continuing to use DreamJar means you accept the update. The newest text is on GitHub. For questions, contact us through [Support](https://www.fuatyazar.com/dreamjar/support).
+DreamJar is provided as it is, without any promise that it is free of faults. As far as the law allows, we are not liable for loss that comes from using it, lost records and lost backups included. Nothing in these terms limits a liability that the law does not allow to be limited, and your rights under the law where you live stay as they are.
+
+These terms are governed by the laws of the United States and of the state where the publisher lives, without taking away the consumer rights you have where you live.
+
+These terms may change from time to time. A routine update takes effect when it is published, and continuing to use DreamJar means you accept it. If a change is material, we will say so at the top of the new text, and where the law requires it we will ask you to agree again. The newest text is on GitHub. For questions, contact us through [Support](https://www.fuatyazar.com/dreamjar/support).
 
 ## Türkçe
 
-DreamJar, bir ailenin çocuğun birikimini ve hayallerini not ettiği bir araçtır. Banka veya ödeme hizmeti değildir. Para tutmaz ve içine yazılanlar kimse arasında borç veya yasal hak doğurmaz.
+DreamJar, bir şirket değil, birey olan Fuat Yazar tarafından yayımlanır. Bir ailenin çocuğun birikimini ve hayallerini not etmesi için bir kayıt tutma ve eğitim aracıdır. Banka veya ödeme hizmeti değildir ve para tutmaz. Uygulamadaki kayıtlar kendi başlarına para, mülkiyet, borç veya ödeme yükümlülüğü doğurmaz, aktarmaz veya garanti etmez. Gerçek hayattaki her düzenleme ilgili kişiler arasında kalır ve onların kendi anlaşmalarına ve yasalara tabidir.
 
 Bu koşulları yalnızca bir ebeveyn veya yasal veli (yaşadığı yerde yasal yaşta bir yetişkin) kabul edebilir, uygulamayı kurabilir, içine ne gireceğine karar verebilir ve çocuğun kullanımıyla ilgilenebilir.
 
 Hangi maceraların önerileceğine veya kabul edileceğine ebeveyn karar verir ve her birinin o çocuk için güvenli olmasını sağlar. Uygulamanın dışındaki gerçek hayat etkinliklerini veya etkileşimlerini yürütmeyiz, denetlemeyiz ve bunların sorumluluğunu üstlenmeyiz.
 
-Kayıtlarınız yalnızca cihazınızda tutulur. Onları göremeyiz ve geri getiremeyiz. Yedeklerinizi, yedek kodunu, kurtarma kodunu ve PIN’lerinizi güvende tutun.
+Kayıtlarınız yalnızca cihazınızda tutulur. Onları göremeyiz ve geri getiremeyiz. Cihazınızı güvende tutmak, yedeklerinizi, yedek kodunuzu, kurtarma kodunuzu ve PIN’lerinizi korumak sizin sorumluluğunuzdadır.
 
-DreamJar’ı bir uygulama mağazasından indirirseniz o mağazanın koşullarına da uymanız gerekir. DreamJar, kendi lisansları altında sunulan açık kaynak kod içerir ([Açık kaynak lisansları](https://www.fuatyazar.com/dreamjar/licences) sayfasına bakın).
+DreamJar’ı bir uygulama mağazasından indirirseniz o mağazanın koşullarına da uymanız gerekir. DreamJar, kendi lisansları altında sunulan açık kaynak kod içerir ([Açık kaynak lisansları](https://www.fuatyazar.com/dreamjar/licences) sayfasına bakın). DreamJar’ın adı, tasarımı ve resimleri yayımcısına aittir. Uygulamayı kendi ailenizde kullanabilirsiniz; açık kaynak lisanslarının izin verdikleri dışında kopyalayamaz veya yeniden satamazsınız.
 
-DreamJar olduğu gibi sunulur; hatasız olduğuna dair bir söz verilmez. Yasanın izin verdiği ölçüde, kayıp kayıtlar ve kayıp yedekler dahil, kullanımından doğan zararlardan sorumlu değiliz. Yaşadığınız yerin yasalarından gelen haklarınız saklıdır.
+DreamJar’ı güncelleyebilir, değiştirebilir veya sunmayı bırakabiliriz. Cihazınızdaki uygulama kayıtlarını korur, ancak cihazınızın yazılımının sonraki sürümleriyle çalışmayabilir. Hesap olmadığı için kimsenin erişimini askıya almayız veya sona erdirmeyiz: verilerinizi silip uygulamayı kaldırarak DreamJar’ı istediğiniz zaman bırakabilirsiniz.
 
-Bu koşullar zaman zaman değişebilir. Güncellenmiş bir sürümü yayımladığımızda yeni metin yayımlandığı anda geçerli olur ve DreamJar’ı kullanmaya devam etmeniz güncellemeyi kabul ettiğiniz anlamına gelir. En güncel metin GitHub’dadır. Sorularınız için [Destek](https://www.fuatyazar.com/dreamjar/support) sayfası üzerinden bize ulaşabilirsiniz.
+DreamJar olduğu gibi sunulur; hatasız olduğuna dair bir söz verilmez. Yasanın izin verdiği ölçüde, kayıp kayıtlar ve kayıp yedekler dahil, kullanımından doğan zararlardan sorumlu değiliz. Bu koşullardaki hiçbir şey, yasanın sınırlanmasına izin vermediği bir sorumluluğu sınırlamaz ve yaşadığınız yerin yasalarından gelen haklarınız saklıdır.
+
+Bu koşullar, yaşadığınız yerdeki tüketici haklarınızı ortadan kaldırmadan, Amerika Birleşik Devletleri yasalarına ve yayımcının yaşadığı eyaletin yasalarına tabidir.
+
+Bu koşullar zaman zaman değişebilir. Olağan bir güncelleme yayımlandığı anda geçerli olur ve DreamJar’ı kullanmaya devam etmeniz onu kabul ettiğiniz anlamına gelir. Önemli bir değişiklik olursa bunu yeni metnin başında belirtiriz ve yasanın gerektirdiği hallerde yeniden onayınızı isteriz. En güncel metin GitHub’dadır. Sorularınız için [Destek](https://www.fuatyazar.com/dreamjar/support) sayfası üzerinden bize ulaşabilirsiniz.
