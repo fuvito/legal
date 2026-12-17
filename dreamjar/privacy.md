@@ -24,7 +24,7 @@ To erase everything, use “Delete all family data”. Removing the app also rem
 
 If we change this policy, we will post the new version here and update the date at the top.
 
-Questions about privacy: dreamjar.contact@gmail.com, or see the Support page on the DreamJar website.
+Questions about privacy: [dreamjar.contact@gmail.com](mailto:dreamjar.contact@gmail.com), or see the [Support page](https://www.fuatyazar.com/dreamjar/support) on the DreamJar website.
 
 ## Türkçe
 
@@ -48,4 +48,4 @@ Her şeyi silmek için “Tüm aile verilerini sil”i kullanın. Uygulamayı ka
 
 Bu politikayı değiştirirsek yeni sürümü burada yayımlar ve üstteki tarihi güncelleriz.
 
-Gizlilikle ilgili sorular için: dreamjar.contact@gmail.com veya DreamJar web sitesindeki Destek sayfası.
+Gizlilikle ilgili sorular için: [dreamjar.contact@gmail.com](mailto:dreamjar.contact@gmail.com) veya DreamJar web sitesindeki [Destek sayfası](https://www.fuatyazar.com/dreamjar/support).
