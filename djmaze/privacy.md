@@ -1,12 +1,12 @@
 # DJMaze privacy policy
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 ## English
 
 DJMaze is a maze game for all ages, published by Fuat Yazar, an individual, not a company. DJMaze has no application servers and no accounts. We do not collect, receive or store any information about you, children included.
 
-There are no ads, no tracking, no analytics and no purchases. The game sends nothing to us or to anyone else, and works without an internet connection. It does not ask for your location, contacts, photos, camera or microphone.
+There are no ads, no tracking, no analytics and no in-app purchases. The game sends nothing to us or to anyone else, and works without an internet connection. It does not ask for your location, contacts, photos, camera or microphone.
 
 So that you can carry on where you left off, the game saves on your device your settings, the maze you have not finished, and the mazes you have finished with their times. We cannot see any of it.
 
@@ -26,7 +26,7 @@ Questions about privacy: [dreamjar.contact@gmail.com](mailto:dreamjar.contact@gm
 
 DJMaze, her yaşa uygun bir labirent oyunudur ve bir şirket değil, birey olan Fuat Yazar tarafından yayımlanır. DJMaze’in uygulama sunucuları veya hesapları yoktur. Çocuklar dahil hiç kimse hakkında bilgi toplamayız, almayız veya saklamayız.
 
-Reklam, takip, analiz ve satın alma yoktur. Oyun bize veya başkasına hiçbir şey göndermez ve internet bağlantısı olmadan çalışır. Konumunuzu, kişilerinizi, fotoğraflarınızı, kameranızı veya mikrofonunuzu istemez.
+Reklam, takip, analiz ve uygulama içi satın alma yoktur. Oyun bize veya başkasına hiçbir şey göndermez ve internet bağlantısı olmadan çalışır. Konumunuzu, kişilerinizi, fotoğraflarınızı, kameranızı veya mikrofonunuzu istemez.
 
 Kaldığınız yerden devam edebilmeniz için oyun cihazınızda ayarlarınızı, bitirmediğiniz labirenti ve bitirdiğiniz labirentleri süreleriyle birlikte saklar. Bunların hiçbirini göremeyiz.
 
@@ -46,7 +46,7 @@ Gizlilikle ilgili sorular için: [dreamjar.contact@gmail.com](mailto:dreamjar.co
 
 DJMaze es un juego de laberintos para todas las edades, publicado por Fuat Yazar, una persona física, no una empresa. DJMaze no tiene servidores de aplicación ni cuentas. No recogemos, recibimos ni guardamos ninguna información sobre ti, tampoco sobre niños.
 
-No hay anuncios, rastreo, analíticas ni compras. El juego no nos envía nada, ni a nosotros ni a nadie, y funciona sin conexión a internet. No pide tu ubicación, contactos, fotos, cámara ni micrófono.
+No hay anuncios, rastreo, analíticas ni compras dentro de la aplicación. El juego no nos envía nada, ni a nosotros ni a nadie, y funciona sin conexión a internet. No pide tu ubicación, contactos, fotos, cámara ni micrófono.
 
 Para que puedas continuar donde lo dejaste, el juego guarda en tu dispositivo tus ajustes, el laberinto que no has terminado y los laberintos terminados con sus tiempos. No podemos ver nada de ello.
 
